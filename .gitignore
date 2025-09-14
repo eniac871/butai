@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.cache/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.log
+.mypy_cache/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Videos and large inputs
+inputs/*.mp4
+
+# Outputs
+outputs/*.mp4
+outputs/*.csv
+outputs/*.json
+
+# Misc
+*.bak
